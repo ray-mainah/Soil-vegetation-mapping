@@ -43,3 +43,7 @@ jupyter notebook soil_vegetation_mapping.ipynb
 ## To do
 
 - [ ] Switch to the harmonised collection, scale reflectance before SAVI, add the standard Bare Soil Index, and rerun.
+
+## Licence
+
+The code is under the [MIT License](LICENSE). It does not cover third-party data: the Sentinel-2 imagery and FAO GAUL boundary keep their own terms. See Data.
