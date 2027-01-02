@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local outputs and credentials
+*.tif
+*.tiff
+.env
+credentials*.json
+
+# OS
+.DS_Store
+Thumbs.db
